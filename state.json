@@ -1,56 +1,53 @@
 {
  "last_alerted": {
-  "FOUR": 1795630451.559981,
-  "RIG": 1795630451.559981,
-  "LYFT": 1795630451.559981,
-  "B": 1795801297.653033,
-  "GRND": 1795801297.653033,
-  "FIGS": 1795801297.653033
+  "CELH": 1796070839.478955,
+  "BORR": 1796070839.478955,
+  "TRIP": 1796070839.478955
  },
  "signals": {
-  "B-1795801297": {
-   "ticker": "B",
-   "created": 1795801297.653033,
+  "CELH-1796070839": {
+   "ticker": "CELH",
+   "created": 1796070839.478955,
    "session": "regular",
    "kind": "pending",
-   "entry": 36.4114,
-   "stop0": 36.0927,
-   "target": 38.4114,
-   "seen_high": 36.400001525878906,
-   "seen_low": 36.244998931884766,
+   "entry": 31.9019,
+   "stop0": 31.576,
+   "target": 33.9019,
+   "seen_high": 31.879899978637695,
+   "seen_low": 31.709999084472656,
    "sent": 0,
    "shares": 2,
-   "value": 72.82,
+   "value": 63.8,
    "fees": 3.0
   },
-  "GRND-1795801297": {
-   "ticker": "GRND",
-   "created": 1795801297.653033,
+  "BORR-1796070839": {
+   "ticker": "BORR",
+   "created": 1796070839.478955,
    "session": "regular",
    "kind": "pending",
-   "entry": 14.8148,
-   "stop0": 14.579,
-   "target": 15.6148,
-   "seen_high": 14.800000190734863,
-   "seen_low": 14.710000038146973,
+   "entry": 4.4144,
+   "stop0": 4.3726,
+   "target": 4.6366,
+   "seen_high": 4.400000095367432,
+   "seen_low": 4.380000114440918,
    "sent": 0,
-   "shares": 5,
-   "value": 74.07,
+   "shares": 18,
+   "value": 79.46,
    "fees": 3.0
   },
-  "FIGS-1795801297": {
-   "ticker": "FIGS",
-   "created": 1795801297.653033,
+  "TRIP-1796070839": {
+   "ticker": "TRIP",
+   "created": 1796070839.478955,
    "session": "regular",
    "kind": "pending",
-   "entry": 22.6625,
-   "stop0": 22.2677,
-   "target": 23.9959,
-   "seen_high": 22.44499969482422,
-   "seen_low": 22.280000686645508,
+   "entry": 7.9529,
+   "stop0": 7.8544,
+   "target": 8.3529,
+   "seen_high": 7.879000186920166,
+   "seen_low": 7.840000152587891,
    "sent": 0,
-   "shares": 3,
-   "value": 67.99,
+   "shares": 10,
+   "value": 79.53,
    "fees": 3.0
   }
  },
@@ -2376,6 +2373,33 @@
    "pnl": -1.207,
    "net_usd": -3.83,
    "triggered": true
+  },
+  {
+   "date": "2026-11-27",
+   "ticker": "B",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 0.133,
+   "net_usd": -2.9,
+   "triggered": true
+  },
+  {
+   "date": "2026-11-27",
+   "ticker": "GRND",
+   "session": "regular",
+   "result": "stop",
+   "pnl": -1.592,
+   "net_usd": -4.18,
+   "triggered": true
+  },
+  {
+   "date": "2026-11-27",
+   "ticker": "FIGS",
+   "session": "regular",
+   "result": "expired",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
   }
  ],
  "meta": {
