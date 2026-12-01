@@ -4,53 +4,7 @@
   "BORR": 1796070839.478955,
   "TRIP": 1796070839.478955
  },
- "signals": {
-  "CELH-1796070839": {
-   "ticker": "CELH",
-   "created": 1796070839.478955,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 31.9019,
-   "stop0": 31.576,
-   "target": 33.9019,
-   "seen_high": 31.879899978637695,
-   "seen_low": 31.709999084472656,
-   "sent": 0,
-   "shares": 2,
-   "value": 63.8,
-   "fees": 3.0
-  },
-  "BORR-1796070839": {
-   "ticker": "BORR",
-   "created": 1796070839.478955,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 4.4144,
-   "stop0": 4.3726,
-   "target": 4.6366,
-   "seen_high": 4.400000095367432,
-   "seen_low": 4.380000114440918,
-   "sent": 0,
-   "shares": 18,
-   "value": 79.46,
-   "fees": 3.0
-  },
-  "TRIP-1796070839": {
-   "ticker": "TRIP",
-   "created": 1796070839.478955,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 7.9529,
-   "stop0": 7.8544,
-   "target": 8.3529,
-   "seen_high": 7.879000186920166,
-   "seen_low": 7.840000152587891,
-   "sent": 0,
-   "shares": 10,
-   "value": 79.53,
-   "fees": 3.0
-  }
- },
+ "signals": {},
  "history": [
   {
    "date": "2026-09-21",
@@ -2400,6 +2354,33 @@
    "pnl": null,
    "net_usd": null,
    "triggered": false
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "CELH",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 0.809,
+   "net_usd": -2.48,
+   "triggered": true
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "BORR",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 0.127,
+   "net_usd": -2.9,
+   "triggered": true
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "TRIP",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 1.598,
+   "net_usd": -1.73,
+   "triggered": true
   }
  ],
  "meta": {
