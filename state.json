@@ -1,10 +1,58 @@
 {
  "last_alerted": {
-  "CELH": 1796070839.478955,
+  "CELH": 1796137815.018888,
   "BORR": 1796070839.478955,
-  "TRIP": 1796070839.478955
+  "TRIP": 1796070839.478955,
+  "NEO": 1796137815.018888,
+  "SNAP": 1796137815.018888
  },
- "signals": {},
+ "signals": {
+  "NEO-1796137815": {
+   "ticker": "NEO",
+   "created": 1796137815.018888,
+   "session": "regular",
+   "kind": "active",
+   "entry": 17.415,
+   "stop0": 17.0175,
+   "target": 18.415,
+   "seen_high": 17.510000228881836,
+   "seen_low": 17.260099411010742,
+   "sent": 0,
+   "shares": 4,
+   "value": 69.66,
+   "fees": 3.0
+  },
+  "SNAP-1796137815": {
+   "ticker": "SNAP",
+   "created": 1796137815.018888,
+   "session": "regular",
+   "kind": "pending",
+   "entry": 5.7708,
+   "stop0": 5.6847,
+   "target": 6.0785,
+   "seen_high": 5.760000228881836,
+   "seen_low": 5.557799816131592,
+   "sent": 0,
+   "shares": 13,
+   "value": 75.02,
+   "fees": 3.0
+  },
+  "CELH-1796137815": {
+   "ticker": "CELH",
+   "created": 1796137815.018888,
+   "session": "regular",
+   "kind": "pending",
+   "entry": 34.1942,
+   "stop0": 33.7597,
+   "target": 36.1942,
+   "seen_high": 34.459999084472656,
+   "seen_low": 34.060001373291016,
+   "sent": 0,
+   "shares": 2,
+   "value": 68.39,
+   "fees": 3.0
+  }
+ },
  "history": [
   {
    "date": "2026-09-21",
