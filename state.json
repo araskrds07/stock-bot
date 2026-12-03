@@ -9,53 +9,7 @@
   "RIOT": 1796244763.811261,
   "FTRE": 1796244763.811261
  },
- "signals": {
-  "JMKE-1796244763": {
-   "ticker": "JMKE",
-   "created": 1796244763.811261,
-   "session": "regular",
-   "kind": "active",
-   "entry": 19.05,
-   "stop0": 18.901,
-   "target": 20.05,
-   "seen_high": 19.049999237060547,
-   "seen_low": 18.889999389648438,
-   "sent": 0,
-   "shares": 4,
-   "value": 76.2,
-   "fees": 3.0
-  },
-  "RIOT-1796244763": {
-   "ticker": "RIOT",
-   "created": 1796244763.811261,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 20.9259,
-   "stop0": 20.7003,
-   "target": 22.2592,
-   "seen_high": 20.895000457763672,
-   "seen_low": 20.764999389648438,
-   "sent": 0,
-   "shares": 3,
-   "value": 62.78,
-   "fees": 3.0
-  },
-  "FTRE-1796244763": {
-   "ticker": "FTRE",
-   "created": 1796244763.811261,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 22.4424,
-   "stop0": 22.1691,
-   "target": 23.7758,
-   "seen_high": 22.274999618530273,
-   "seen_low": 22.139999389648438,
-   "sent": 0,
-   "shares": 3,
-   "value": 67.33,
-   "fees": 3.0
-  }
- },
+ "signals": {},
  "history": [
   {
    "date": "2026-09-21",
@@ -2459,6 +2413,33 @@
    "pnl": -1.271,
    "net_usd": -3.87,
    "triggered": true
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "JMKE",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 0.21,
+   "net_usd": -2.84,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "RIOT",
+   "session": "regular",
+   "result": "cancelled",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "FTRE",
+   "session": "regular",
+   "result": "expired",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
   }
  ],
  "meta": {
