@@ -10,53 +10,7 @@
   "NTSK": 1796344307.911118,
   "RGTI": 1796344307.911118
  },
- "signals": {
-  "QNT-1796344307": {
-   "ticker": "QNT",
-   "created": 1796344307.911118,
-   "session": "afterhours",
-   "kind": "active",
-   "entry": 56.1812,
-   "stop0": 55.414,
-   "target": 60.1812,
-   "seen_high": 56.1812,
-   "seen_low": 55.6,
-   "sent": 0,
-   "shares": 1,
-   "value": 56.18,
-   "fees": 3.0
-  },
-  "NTSK-1796344307": {
-   "ticker": "NTSK",
-   "created": 1796344307.911118,
-   "session": "afterhours",
-   "kind": "pending",
-   "entry": 37.2372,
-   "stop0": 36.953,
-   "target": 39.2372,
-   "seen_high": 37.1,
-   "seen_low": 37.0,
-   "sent": 0,
-   "shares": 2,
-   "value": 74.47,
-   "fees": 3.0
-  },
-  "RGTI-1796344307": {
-   "ticker": "RGTI",
-   "created": 1796344307.911118,
-   "session": "afterhours",
-   "kind": "pending",
-   "entry": 12.0587,
-   "stop0": 11.9438,
-   "target": 12.7254,
-   "seen_high": 11.98,
-   "seen_low": 11.98,
-   "sent": 0,
-   "shares": 6,
-   "value": 72.35,
-   "fees": 3.0
-  }
- },
+ "signals": {},
  "history": [
   {
    "date": "2026-09-21",
@@ -2484,6 +2438,33 @@
    "ticker": "FTRE",
    "session": "regular",
    "result": "expired",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "QNT",
+   "session": "afterhours",
+   "result": "eod",
+   "pnl": 0.033,
+   "net_usd": -2.98,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "NTSK",
+   "session": "afterhours",
+   "result": "cancelled",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "RGTI",
+   "session": "afterhours",
+   "result": "cancelled",
    "pnl": null,
    "net_usd": null,
    "triggered": false
