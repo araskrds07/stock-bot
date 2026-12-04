@@ -1,15 +1,62 @@
 {
  "last_alerted": {
   "CELH": 1796137815.018888,
-  "BORR": 1796070839.478955,
-  "TRIP": 1796070839.478955,
   "NEO": 1796137815.018888,
   "SNAP": 1796137815.018888,
   "JMKE": 1796244763.811261,
   "RIOT": 1796244763.811261,
-  "FTRE": 1796244763.811261
+  "FTRE": 1796244763.811261,
+  "QNT": 1796344307.911118,
+  "NTSK": 1796344307.911118,
+  "RGTI": 1796344307.911118
  },
- "signals": {},
+ "signals": {
+  "QNT-1796344307": {
+   "ticker": "QNT",
+   "created": 1796344307.911118,
+   "session": "afterhours",
+   "kind": "active",
+   "entry": 56.1812,
+   "stop0": 55.414,
+   "target": 60.1812,
+   "seen_high": 56.1812,
+   "seen_low": 55.6,
+   "sent": 0,
+   "shares": 1,
+   "value": 56.18,
+   "fees": 3.0
+  },
+  "NTSK-1796344307": {
+   "ticker": "NTSK",
+   "created": 1796344307.911118,
+   "session": "afterhours",
+   "kind": "pending",
+   "entry": 37.2372,
+   "stop0": 36.953,
+   "target": 39.2372,
+   "seen_high": 37.1,
+   "seen_low": 37.0,
+   "sent": 0,
+   "shares": 2,
+   "value": 74.47,
+   "fees": 3.0
+  },
+  "RGTI-1796344307": {
+   "ticker": "RGTI",
+   "created": 1796344307.911118,
+   "session": "afterhours",
+   "kind": "pending",
+   "entry": 12.0587,
+   "stop0": 11.9438,
+   "target": 12.7254,
+   "seen_high": 11.98,
+   "seen_low": 11.98,
+   "sent": 0,
+   "shares": 6,
+   "value": 72.35,
+   "fees": 3.0
+  }
+ },
  "history": [
   {
    "date": "2026-09-21",
@@ -2444,6 +2491,6 @@
  ],
  "meta": {
   "fail_count": 0,
-  "summary_date": "2026-11-20"
+  "summary_date": "2026-12-03"
  }
 }
