@@ -1,29 +1,54 @@
 {
  "last_alerted": {
-  "JMKE": 1796244763.811261,
-  "RIOT": 1796244763.811261,
-  "FTRE": 1796244763.811261,
-  "QNT": 1796344307.911118,
-  "NTSK": 1796344307.911118,
-  "RGTI": 1796344307.911118,
-  "DFTX": 1796401747.706413,
-  "ETON": 1796401747.706413,
-  "CVNA": 1796426741.540942
+  "CVNA": 1796426741.540942,
+  "CELH": 1796677504.583858,
+  "RBLX": 1796677504.583858,
+  "DXCM": 1796677504.583858
  },
  "signals": {
-  "CVNA-1796426741": {
-   "ticker": "CVNA",
-   "created": 1796426741.540942,
+  "CELH-1796677504": {
+   "ticker": "CELH",
+   "created": 1796677504.583858,
    "session": "afterhours",
    "kind": "pending",
-   "entry": 73.4934,
-   "stop0": 73.0186,
-   "target": 77.4934,
-   "seen_high": 73.0,
-   "seen_low": 72.91,
+   "entry": 35.8008,
+   "stop0": 35.4376,
+   "target": 37.8008,
+   "seen_high": 35.7041,
+   "seen_low": 34.98,
+   "sent": 0,
+   "shares": 2,
+   "value": 71.6,
+   "fees": 3.0
+  },
+  "RBLX-1796677504": {
+   "ticker": "RBLX",
+   "created": 1796677504.583858,
+   "session": "afterhours",
+   "kind": "pending",
+   "entry": 64.7056,
+   "stop0": 63.8008,
+   "target": 68.7056,
+   "seen_high": 64.49,
+   "seen_low": 64.28,
    "sent": 0,
    "shares": 1,
-   "value": 73.49,
+   "value": 64.71,
+   "fees": 3.0
+  },
+  "DXCM-1796677504": {
+   "ticker": "DXCM",
+   "created": 1796677504.583858,
+   "session": "afterhours",
+   "kind": "pending",
+   "entry": 76.6165,
+   "stop0": 76.136,
+   "target": 80.6165,
+   "seen_high": 76.31999969482422,
+   "seen_low": 75.91999816894531,
+   "sent": 0,
+   "shares": 1,
+   "value": 76.62,
    "fees": 3.0
   }
  },
@@ -2502,10 +2527,19 @@
    "pnl": 1.02,
    "net_usd": -2.27,
    "triggered": true
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "CVNA",
+   "session": "afterhours",
+   "result": "cancelled",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
   }
  ],
  "meta": {
   "fail_count": 0,
-  "summary_date": "2026-12-04"
+  "summary_date": "2026-12-07"
  }
 }
