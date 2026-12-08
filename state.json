@@ -4,53 +4,7 @@
   "RBLX": 1796677504.583858,
   "DXCM": 1796677504.583858
  },
- "signals": {
-  "CELH-1796677504": {
-   "ticker": "CELH",
-   "created": 1796677504.583858,
-   "session": "afterhours",
-   "kind": "pending",
-   "entry": 35.8008,
-   "stop0": 35.4376,
-   "target": 37.8008,
-   "seen_high": 35.7041,
-   "seen_low": 34.98,
-   "sent": 0,
-   "shares": 2,
-   "value": 71.6,
-   "fees": 3.0
-  },
-  "RBLX-1796677504": {
-   "ticker": "RBLX",
-   "created": 1796677504.583858,
-   "session": "afterhours",
-   "kind": "pending",
-   "entry": 64.7056,
-   "stop0": 63.8008,
-   "target": 68.7056,
-   "seen_high": 64.49,
-   "seen_low": 64.28,
-   "sent": 0,
-   "shares": 1,
-   "value": 64.71,
-   "fees": 3.0
-  },
-  "DXCM-1796677504": {
-   "ticker": "DXCM",
-   "created": 1796677504.583858,
-   "session": "afterhours",
-   "kind": "pending",
-   "entry": 76.6165,
-   "stop0": 76.136,
-   "target": 80.6165,
-   "seen_high": 76.31999969482422,
-   "seen_low": 75.91999816894531,
-   "sent": 0,
-   "shares": 1,
-   "value": 76.62,
-   "fees": 3.0
-  }
- },
+ "signals": {},
  "history": [
   {
    "date": "2026-09-21",
@@ -2532,6 +2486,33 @@
    "ticker": "CVNA",
    "session": "afterhours",
    "result": "cancelled",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "CELH",
+   "session": "afterhours",
+   "result": "cancelled",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "RBLX",
+   "session": "afterhours",
+   "result": "expired",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "DXCM",
+   "session": "afterhours",
+   "result": "expired",
    "pnl": null,
    "net_usd": null,
    "triggered": false

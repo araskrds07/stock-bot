@@ -1,6 +1,6 @@
 {
- "date": "2026-12-07",
- "built_at": 1796677509.9832184,
+ "date": "2026-12-08",
+ "built_at": 1796725540.4451873,
  "tickers": [
   "RBLX",
   "MGNI",
@@ -8,121 +8,121 @@
   "CELH",
   "BHVN",
   "S",
+  "FIGR",
   "BRBR",
+  "SM",
   "CVNA",
   "DXCM",
-  "FIGR",
   "ZLAB",
   "U",
-  "LAES",
   "NCNO",
   "RKT"
  ],
  "meta": {
   "RBLX": {
-   "atr_pct": 5.45,
-   "rvol": 2.2,
-   "change": 8.03,
-   "price": 64.54,
-   "score": 4.51
+   "atr_pct": 5.8,
+   "rvol": 2.69,
+   "change": 7.97,
+   "price": 64.5,
+   "score": 4.61
   },
   "MGNI": {
-   "atr_pct": 4.22,
-   "rvol": 2.44,
+   "atr_pct": 4.51,
+   "rvol": 2.51,
    "change": 4.82,
    "price": 30.25,
-   "score": 4.39
+   "score": 4.37
   },
   "ATEN": {
-   "atr_pct": 5.19,
-   "rvol": 2.07,
+   "atr_pct": 5.55,
+   "rvol": 2.28,
    "change": 4.12,
    "price": 36.66,
-   "score": 4.23
+   "score": 4.17
   },
   "CELH": {
-   "atr_pct": 5.72,
-   "rvol": 1.2,
+   "atr_pct": 5.8,
+   "rvol": 1.21,
    "change": 5.47,
    "price": 35.69,
-   "score": 4.05
+   "score": 4.06
   },
   "BHVN": {
-   "atr_pct": 6.18,
-   "rvol": 1.12,
-   "change": 6.21,
-   "price": 15.31,
-   "score": 3.87
+   "atr_pct": 6.51,
+   "rvol": 1.24,
+   "change": 6.24,
+   "price": 15.32,
+   "score": 3.88
   },
   "S": {
-   "atr_pct": 5.6,
-   "rvol": 2.23,
-   "change": 1.0,
-   "price": 32.21,
-   "score": 3.74
-  },
-  "BRBR": {
-   "atr_pct": 6.57,
-   "rvol": 0.56,
-   "change": 4.2,
-   "price": 17.49,
-   "score": 3.52
-  },
-  "CVNA": {
-   "atr_pct": 4.95,
-   "rvol": 0.86,
-   "change": 1.82,
-   "price": 74.51,
-   "score": 2.98
-  },
-  "DXCM": {
-   "atr_pct": 4.82,
-   "rvol": 1.62,
-   "change": 5.12,
-   "price": 76.23,
-   "score": 2.79
+   "atr_pct": 5.78,
+   "rvol": 2.51,
+   "change": 1.03,
+   "price": 32.22,
+   "score": 3.72
   },
   "FIGR": {
-   "atr_pct": 7.08,
-   "rvol": 1.3,
+   "atr_pct": 7.17,
+   "rvol": 1.31,
    "change": 3.91,
    "price": 27.37,
-   "score": 2.79
+   "score": 3.53
+  },
+  "BRBR": {
+   "atr_pct": 6.78,
+   "rvol": 0.65,
+   "change": 4.17,
+   "price": 17.48,
+   "score": 3.49
+  },
+  "SM": {
+   "atr_pct": 4.22,
+   "rvol": 2.42,
+   "change": 7.23,
+   "price": 31.74,
+   "score": 3.42
+  },
+  "CVNA": {
+   "atr_pct": 4.9,
+   "rvol": 0.98,
+   "change": 1.78,
+   "price": 74.48,
+   "score": 3.02
+  },
+  "DXCM": {
+   "atr_pct": 5.15,
+   "rvol": 1.8,
+   "change": 5.12,
+   "price": 76.23,
+   "score": 2.93
   },
   "ZLAB": {
-   "atr_pct": 4.75,
-   "rvol": 1.76,
+   "atr_pct": 4.9,
+   "rvol": 1.77,
    "change": 5.63,
    "price": 24.97,
-   "score": 2.72
+   "score": 2.76
   },
   "U": {
-   "atr_pct": 5.92,
-   "rvol": 0.54,
+   "atr_pct": 5.91,
+   "rvol": 0.6,
    "change": 0.86,
    "price": 50.45,
-   "score": 2.58
-  },
-  "LAES": {
-   "atr_pct": 11.02,
-   "rvol": 2.18,
-   "change": 10.39,
-   "price": 3.72,
-   "score": 2.34
+   "score": 2.61
   },
   "NCNO": {
-   "atr_pct": 5.07,
-   "rvol": 1.21,
+   "atr_pct": 5.23,
+   "rvol": 1.24,
    "change": 3.36,
    "price": 20.32,
-   "score": 2.25
+   "score": 2.29
   },
   "RKT": {
-   "atr_pct": 4.28,
-   "rvol": 0.54,
-   "change": -0.62,
-   "price": 15.12,
-   "score": 2.2
+   "atr_pct": 4.32,
+   "rvol": 0.62,
+   "change": -0.59,
+   "price": 15.13,
+   "score": 2.25
   }
  },
  "post_open_ranked": false,
