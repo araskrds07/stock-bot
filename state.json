@@ -7,53 +7,7 @@
   "APPN": 1796759431.445241,
   "KVYO": 1796759431.445241
  },
- "signals": {
-  "LAZ-1796759431": {
-   "ticker": "LAZ",
-   "created": 1796759431.445241,
-   "session": "regular",
-   "kind": "active",
-   "entry": 39.3087,
-   "stop0": 38.7022,
-   "target": 41.3087,
-   "seen_high": 39.308650970458984,
-   "seen_low": 39.165000915527344,
-   "sent": 0,
-   "shares": 2,
-   "value": 78.62,
-   "fees": 3.0
-  },
-  "APPN-1796759431": {
-   "ticker": "APPN",
-   "created": 1796759431.445241,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 57.4474,
-   "stop0": 57.0074,
-   "target": 61.4474,
-   "seen_high": 57.060001373291016,
-   "seen_low": 57.060001373291016,
-   "sent": 0,
-   "shares": 1,
-   "value": 57.45,
-   "fees": 3.0
-  },
-  "KVYO-1796759431": {
-   "ticker": "KVYO",
-   "created": 1796759431.445241,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 23.8238,
-   "stop0": 23.6567,
-   "target": 25.1571,
-   "seen_high": 23.7549991607666,
-   "seen_low": 23.700000762939453,
-   "sent": 0,
-   "shares": 3,
-   "value": 71.47,
-   "fees": 3.0
-  }
- },
+ "signals": {},
  "history": [
   {
    "date": "2026-09-21",
@@ -2565,6 +2519,33 @@
    "pnl": null,
    "net_usd": null,
    "triggered": false
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "LAZ",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 1.021,
+   "net_usd": -2.2,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "APPN",
+   "session": "regular",
+   "result": "cancelled",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "KVYO",
+   "session": "regular",
+   "result": "eod",
+   "pnl": -0.037,
+   "net_usd": -3.03,
+   "triggered": true
   }
  ],
  "meta": {
