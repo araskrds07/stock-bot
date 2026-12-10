@@ -9,53 +9,7 @@
   "FRVO": 1796856591.636984,
   "QXO": 1796856591.636984
  },
- "signals": {
-  "FRVO-1796856591": {
-   "ticker": "FRVO",
-   "created": 1796856591.636984,
-   "session": "afterhours",
-   "kind": "active",
-   "entry": 12.98,
-   "stop0": 12.7671,
-   "target": 13.6467,
-   "seen_high": 12.98,
-   "seen_low": 12.98,
-   "sent": 0,
-   "shares": 6,
-   "value": 77.88,
-   "fees": 3.0
-  },
-  "CELH-1796856591": {
-   "ticker": "CELH",
-   "created": 1796856591.636984,
-   "session": "afterhours",
-   "kind": "pending",
-   "entry": 36.2162,
-   "stop0": 35.8342,
-   "target": 38.2162,
-   "seen_high": 36.11,
-   "seen_low": 36.11,
-   "sent": 0,
-   "shares": 2,
-   "value": 72.43,
-   "fees": 3.0
-  },
-  "QXO-1796856591": {
-   "ticker": "QXO",
-   "created": 1796856591.636984,
-   "session": "afterhours",
-   "kind": "pending",
-   "entry": 12.5726,
-   "stop0": 12.3842,
-   "target": 13.2392,
-   "seen_high": 12.4799,
-   "seen_low": 12.4799,
-   "sent": 0,
-   "shares": 6,
-   "value": 75.44,
-   "fees": 3.0
-  }
- },
+ "signals": {},
  "history": [
   {
    "date": "2026-09-21",
@@ -2594,6 +2548,33 @@
    "pnl": -0.037,
    "net_usd": -3.03,
    "triggered": true
+  },
+  {
+   "date": "2026-12-09",
+   "ticker": "FRVO",
+   "session": "afterhours",
+   "result": "eod",
+   "pnl": -0.231,
+   "net_usd": -3.18,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-09",
+   "ticker": "CELH",
+   "session": "afterhours",
+   "result": "expired",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
+  },
+  {
+   "date": "2026-12-09",
+   "ticker": "QXO",
+   "session": "afterhours",
+   "result": "expired",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
   }
  ],
  "meta": {
