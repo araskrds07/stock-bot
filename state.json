@@ -1,13 +1,58 @@
 {
  "last_alerted": {
-  "CELH": 1796856591.636984,
-  "LAZ": 1796759431.445241,
-  "APPN": 1796759431.445241,
-  "KVYO": 1796759431.445241,
+  "CELH": 1797036830.772437,
   "FRVO": 1796856591.636984,
-  "QXO": 1796856591.636984
+  "QXO": 1796856591.636984,
+  "RIVN": 1797036830.772437,
+  "AAL": 1797036830.772437
  },
- "signals": {},
+ "signals": {
+  "CELH-1797036830": {
+   "ticker": "CELH",
+   "created": 1797036830.772437,
+   "session": "afterhours",
+   "kind": "active",
+   "entry": 36.0,
+   "stop0": 35.8506,
+   "target": 38.0,
+   "seen_high": 36.0,
+   "seen_low": 35.6623,
+   "sent": 0,
+   "shares": 2,
+   "value": 72.0,
+   "fees": 3.0
+  },
+  "RIVN-1797036830": {
+   "ticker": "RIVN",
+   "created": 1797036830.772437,
+   "session": "afterhours",
+   "kind": "pending",
+   "entry": 12.062,
+   "stop0": 12.0347,
+   "target": 12.7287,
+   "seen_high": 12.05,
+   "seen_low": 12.0,
+   "sent": 0,
+   "shares": 6,
+   "value": 72.37,
+   "fees": 3.0
+  },
+  "AAL-1797036830": {
+   "ticker": "AAL",
+   "created": 1797036830.772437,
+   "session": "afterhours",
+   "kind": "pending",
+   "entry": 13.013,
+   "stop0": 12.9855,
+   "target": 13.6797,
+   "seen_high": 13.0,
+   "seen_low": 12.98,
+   "sent": 0,
+   "shares": 6,
+   "value": 78.08,
+   "fees": 3.0
+  }
+ },
  "history": [
   {
    "date": "2026-09-21",
@@ -2577,6 +2622,6 @@
  ],
  "meta": {
   "fail_count": 0,
-  "summary_date": "2026-12-09"
+  "summary_date": "2026-12-11"
  }
 }
