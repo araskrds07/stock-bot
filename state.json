@@ -2,9 +2,58 @@
  "last_alerted": {
   "XNCR": 1797361233.492396,
   "YOU": 1797361233.492396,
-  "LQDA": 1797361233.492396
+  "LQDA": 1797361233.492396,
+  "TXG": 1797445712.705612,
+  "ALGM": 1797445712.705612,
+  "CECO": 1797445712.705612
  },
- "signals": {},
+ "signals": {
+  "TXG-1797445712": {
+   "ticker": "TXG",
+   "created": 1797445712.705612,
+   "session": "regular",
+   "kind": "active",
+   "entry": 69.27,
+   "stop0": 67.7255,
+   "target": 73.27,
+   "seen_high": 69.62989807128906,
+   "seen_low": 68.95999908447266,
+   "sent": 0,
+   "shares": 1,
+   "value": 69.27,
+   "fees": 3.0
+  },
+  "ALGM-1797445712": {
+   "ticker": "ALGM",
+   "created": 1797445712.705612,
+   "session": "regular",
+   "kind": "pending",
+   "entry": 29.9199,
+   "stop0": 29.4976,
+   "target": 31.9199,
+   "seen_high": 29.834999084472656,
+   "seen_low": 29.520000457763672,
+   "sent": 0,
+   "shares": 2,
+   "value": 59.84,
+   "fees": 3.0
+  },
+  "CECO-1797445712": {
+   "ticker": "CECO",
+   "created": 1797445712.705612,
+   "session": "regular",
+   "kind": "pending",
+   "entry": 56.6566,
+   "stop0": 55.8112,
+   "target": 60.6566,
+   "seen_high": 56.56999969482422,
+   "seen_low": 56.29999923706055,
+   "sent": 0,
+   "shares": 1,
+   "value": 56.66,
+   "fees": 3.0
+  }
+ },
  "history": [
   {
    "date": "2026-09-21",
