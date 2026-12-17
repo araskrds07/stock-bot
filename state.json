@@ -12,68 +12,7 @@
   "MXL": 1797535108.939248,
   "FIGR": 1797535108.939248
  },
- "signals": {
-  "HOOD-1797518495": {
-   "ticker": "HOOD",
-   "created": 1797518495.129806,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 68.3182,
-   "stop0": 67.8049,
-   "target": 72.3182,
-   "seen_high": 68.0999984741211,
-   "seen_low": 67.0199966430664,
-   "sent": 2,
-   "shares": 1,
-   "value": 68.32,
-   "fees": 3.0
-  },
-  "FIGR-1797535108": {
-   "ticker": "FIGR",
-   "created": 1797535108.939248,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 27.4975,
-   "stop0": 27.2526,
-   "target": 29.4975,
-   "seen_high": 27.315000534057617,
-   "seen_low": 27.239999771118164,
-   "sent": 0,
-   "shares": 2,
-   "value": 54.99,
-   "fees": 3.0
-  },
-  "ALGM-1797535108": {
-   "ticker": "ALGM",
-   "created": 1797535108.939248,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 33.7938,
-   "stop0": 33.4917,
-   "target": 35.7938,
-   "seen_high": 33.60499954223633,
-   "seen_low": 33.58000183105469,
-   "sent": 0,
-   "shares": 2,
-   "value": 67.59,
-   "fees": 3.0
-  },
-  "MXL-1797535108": {
-   "ticker": "MXL",
-   "created": 1797535108.939248,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 54.4144,
-   "stop0": 53.7827,
-   "target": 58.4144,
-   "seen_high": 54.13999938964844,
-   "seen_low": 53.9900016784668,
-   "sent": 0,
-   "shares": 1,
-   "value": 54.41,
-   "fees": 3.0
-  }
- },
+ "signals": {},
  "history": [
   {
    "date": "2026-09-21",
@@ -2747,10 +2686,46 @@
    "pnl": null,
    "net_usd": null,
    "triggered": false
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "HOOD",
+   "session": "regular",
+   "result": "target",
+   "pnl": 5.855,
+   "net_usd": 1.0,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "FIGR",
+   "session": "regular",
+   "result": "cancelled",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "ALGM",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 2.415,
+   "net_usd": -1.37,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "MXL",
+   "session": "regular",
+   "result": "breakeven",
+   "pnl": 0.0,
+   "net_usd": -3.0,
+   "triggered": true
   }
  ],
  "meta": {
   "fail_count": 0,
-  "summary_date": "2026-12-16"
+  "summary_date": "2026-12-17"
  }
 }
