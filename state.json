@@ -5,52 +5,39 @@
   "LQDA": 1797361233.492396,
   "TXG": 1797445712.705612,
   "ALGM": 1797445712.705612,
-  "CECO": 1797445712.705612
+  "CECO": 1797445712.705612,
+  "FRVO": 1797467268.445083,
+  "TDOC": 1797467268.445083
  },
  "signals": {
-  "TXG-1797445712": {
-   "ticker": "TXG",
-   "created": 1797445712.705612,
-   "session": "regular",
-   "kind": "active",
-   "entry": 69.27,
-   "stop0": 67.7255,
-   "target": 73.27,
-   "seen_high": 69.62989807128906,
-   "seen_low": 68.95999908447266,
+  "FRVO-1797467268": {
+   "ticker": "FRVO",
+   "created": 1797467268.445083,
+   "session": "afterhours",
+   "kind": "pending",
+   "entry": 16.6767,
+   "stop0": 16.5434,
+   "target": 17.6767,
+   "seen_high": 16.64,
+   "seen_low": 16.63,
    "sent": 0,
-   "shares": 1,
-   "value": 69.27,
+   "shares": 4,
+   "value": 66.71,
    "fees": 3.0
   },
-  "ALGM-1797445712": {
-   "ticker": "ALGM",
-   "created": 1797445712.705612,
-   "session": "regular",
+  "TDOC-1797467268": {
+   "ticker": "TDOC",
+   "created": 1797467268.445083,
+   "session": "afterhours",
    "kind": "pending",
-   "entry": 29.9199,
-   "stop0": 29.4976,
-   "target": 31.9199,
-   "seen_high": 29.834999084472656,
-   "seen_low": 29.520000457763672,
+   "entry": 8.2332,
+   "stop0": 8.1538,
+   "target": 8.6777,
+   "seen_high": 8.19,
+   "seen_low": 8.19,
    "sent": 0,
-   "shares": 2,
-   "value": 59.84,
-   "fees": 3.0
-  },
-  "CECO-1797445712": {
-   "ticker": "CECO",
-   "created": 1797445712.705612,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 56.6566,
-   "stop0": 55.8112,
-   "target": 60.6566,
-   "seen_high": 56.56999969482422,
-   "seen_low": 56.29999923706055,
-   "sent": 0,
-   "shares": 1,
-   "value": 56.66,
+   "shares": 9,
+   "value": 74.1,
    "fees": 3.0
   }
  },
@@ -2673,10 +2660,37 @@
    "pnl": -0.877,
    "net_usd": -3.61,
    "triggered": true
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "TXG",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 3.465,
+   "net_usd": -0.6,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "ALGM",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 2.073,
+   "net_usd": -1.76,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "CECO",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 0.8,
+   "net_usd": -2.55,
+   "triggered": true
   }
  ],
  "meta": {
   "fail_count": 0,
-  "summary_date": "2026-12-11"
+  "summary_date": "2026-12-16"
  }
 }
