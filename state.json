@@ -7,37 +7,39 @@
   "ALGM": 1797445712.705612,
   "CECO": 1797445712.705612,
   "FRVO": 1797467268.445083,
-  "TDOC": 1797467268.445083
+  "TDOC": 1797467268.445083,
+  "HOOD": 1797518495.129806,
+  "MXL": 1797518495.129806
  },
  "signals": {
-  "FRVO-1797467268": {
-   "ticker": "FRVO",
-   "created": 1797467268.445083,
-   "session": "afterhours",
+  "HOOD-1797518495": {
+   "ticker": "HOOD",
+   "created": 1797518495.129806,
+   "session": "regular",
    "kind": "pending",
-   "entry": 16.6767,
-   "stop0": 16.5434,
-   "target": 17.6767,
-   "seen_high": 16.64,
-   "seen_low": 16.63,
+   "entry": 68.3182,
+   "stop0": 67.8049,
+   "target": 72.3182,
+   "seen_high": 68.0999984741211,
+   "seen_low": 67.0199966430664,
    "sent": 0,
-   "shares": 4,
-   "value": 66.71,
+   "shares": 1,
+   "value": 68.32,
    "fees": 3.0
   },
-  "TDOC-1797467268": {
-   "ticker": "TDOC",
-   "created": 1797467268.445083,
-   "session": "afterhours",
+  "MXL-1797518495": {
+   "ticker": "MXL",
+   "created": 1797518495.129806,
+   "session": "regular",
    "kind": "pending",
-   "entry": 8.2332,
-   "stop0": 8.1538,
-   "target": 8.6777,
-   "seen_high": 8.19,
-   "seen_low": 8.19,
+   "entry": 51.5515,
+   "stop0": 50.8839,
+   "target": 55.5515,
+   "seen_high": 52.5,
+   "seen_low": 51.06999969482422,
    "sent": 0,
-   "shares": 9,
-   "value": 74.1,
+   "shares": 1,
+   "value": 51.55,
    "fees": 3.0
   }
  },
@@ -2687,6 +2689,24 @@
    "pnl": 0.8,
    "net_usd": -2.55,
    "triggered": true
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "FRVO",
+   "session": "afterhours",
+   "result": "expired",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "TDOC",
+   "session": "afterhours",
+   "result": "expired",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
   }
  ],
  "meta": {
