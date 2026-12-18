@@ -10,52 +10,55 @@
   "FIGR": 1797535108.939248,
   "ONDS": 1797620912.967213,
   "TTD": 1797620912.967213,
-  "CELH": 1797620912.967213
+  "CELH": 1797620912.967213,
+  "MCHP": 1797633753.828273,
+  "SAIL": 1797633753.828273,
+  "DAN": 1797633753.828273
  },
  "signals": {
-  "ONDS-1797620912": {
-   "ticker": "ONDS",
-   "created": 1797620912.967213,
-   "session": "regular",
+  "MCHP-1797633753": {
+   "ticker": "MCHP",
+   "created": 1797633753.828273,
+   "session": "afterhours",
    "kind": "active",
-   "entry": 4.585,
-   "stop0": 4.5055,
-   "target": 4.8203,
-   "seen_high": 4.610000133514404,
-   "seen_low": 4.559999942779541,
+   "entry": 64.9931,
+   "stop0": 64.5185,
+   "target": 68.9931,
+   "seen_high": 64.9931,
+   "seen_low": 64.9931,
    "sent": 0,
-   "shares": 17,
-   "value": 77.95,
+   "shares": 1,
+   "value": 64.99,
    "fees": 3.0
   },
-  "TTD-1797620912": {
-   "ticker": "TTD",
-   "created": 1797620912.967213,
-   "session": "regular",
+  "SAIL-1797633753": {
+   "ticker": "SAIL",
+   "created": 1797633753.828273,
+   "session": "afterhours",
    "kind": "pending",
-   "entry": 15.5255,
-   "stop0": 15.3897,
-   "target": 16.3255,
-   "seen_high": 15.399999618530273,
-   "seen_low": 15.369999885559082,
-   "sent": 0,
-   "shares": 5,
-   "value": 77.63,
-   "fees": 3.0
-  },
-  "CELH-1797620912": {
-   "ticker": "CELH",
-   "created": 1797620912.967213,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 36.3713,
-   "stop0": 35.9969,
-   "target": 38.3713,
-   "seen_high": 36.08000183105469,
-   "seen_low": 35.935001373291016,
+   "entry": 27.4274,
+   "stop0": 27.2643,
+   "target": 29.4274,
+   "seen_high": 27.2948,
+   "seen_low": 27.2948,
    "sent": 0,
    "shares": 2,
-   "value": 72.74,
+   "value": 54.85,
+   "fees": 3.0
+  },
+  "DAN-1797633753": {
+   "ticker": "DAN",
+   "created": 1797633753.828273,
+   "session": "afterhours",
+   "kind": "pending",
+   "entry": 21.001,
+   "stop0": 20.8893,
+   "target": 22.3343,
+   "seen_high": 20.95,
+   "seen_low": 20.95,
+   "sent": 0,
+   "shares": 3,
+   "value": 63.0,
    "fees": 3.0
   }
  },
@@ -2768,10 +2771,37 @@
    "pnl": 0.0,
    "net_usd": -3.0,
    "triggered": true
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "ONDS",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 2.29,
+   "net_usd": -1.21,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "TTD",
+   "session": "regular",
+   "result": "eod",
+   "pnl": -0.229,
+   "net_usd": -3.18,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "CELH",
+   "session": "regular",
+   "result": "cancelled",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
   }
  ],
  "meta": {
   "fail_count": 0,
-  "summary_date": "2026-12-17"
+  "summary_date": "2026-12-18"
  }
 }
