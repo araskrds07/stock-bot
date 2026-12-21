@@ -1,58 +1,40 @@
 {
  "last_alerted": {
-  "ONDS": 1797620912.967213,
-  "TTD": 1797620912.967213,
-  "CELH": 1797620912.967213,
-  "MCHP": 1797633753.828273,
   "SAIL": 1797873587.432221,
-  "DAN": 1797633753.828273,
   "HAWK": 1797873587.432221,
-  "PBLS": 1797873587.432221
+  "PBLS": 1797873587.432221,
+  "BB": 1797896306.630605,
+  "PL": 1797896306.630605
  },
  "signals": {
-  "SAIL-1797873587": {
-   "ticker": "SAIL",
-   "created": 1797873587.432221,
-   "session": "regular",
+  "BB-1797896306": {
+   "ticker": "BB",
+   "created": 1797896306.630605,
+   "session": "afterhours",
    "kind": "pending",
-   "entry": 28.6987,
-   "stop0": 28.3616,
-   "target": 30.6987,
-   "seen_high": 28.530000686645508,
-   "seen_low": 28.469999313354492,
+   "entry": 13.4224,
+   "stop0": 13.307,
+   "target": 14.2224,
+   "seen_high": 13.4042,
+   "seen_low": 13.35,
    "sent": 0,
-   "shares": 2,
-   "value": 57.4,
+   "shares": 5,
+   "value": 67.11,
    "fees": 3.0
   },
-  "HAWK-1797873587": {
-   "ticker": "HAWK",
-   "created": 1797873587.432221,
-   "session": "regular",
+  "PL-1797896306": {
+   "ticker": "PL",
+   "created": 1797896306.630605,
+   "session": "afterhours",
    "kind": "pending",
-   "entry": 22.057,
-   "stop0": 21.6683,
-   "target": 23.3904,
-   "seen_high": 21.850000381469727,
-   "seen_low": 21.81999969482422,
+   "entry": 14.2542,
+   "stop0": 14.1179,
+   "target": 15.0542,
+   "seen_high": 14.21,
+   "seen_low": 14.17,
    "sent": 0,
-   "shares": 3,
-   "value": 66.17,
-   "fees": 3.0
-  },
-  "PBLS-1797873587": {
-   "ticker": "PBLS",
-   "created": 1797873587.432221,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 38.5185,
-   "stop0": 37.8321,
-   "target": 40.5185,
-   "seen_high": 38.61000061035156,
-   "seen_low": 38.380001068115234,
-   "sent": 0,
-   "shares": 2,
-   "value": 77.04,
+   "shares": 5,
+   "value": 71.27,
    "fees": 3.0
   }
  },
@@ -2819,10 +2801,37 @@
    "pnl": 0.186,
    "net_usd": -2.88,
    "triggered": true
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "SAIL",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 0.109,
+   "net_usd": -2.94,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "HAWK",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 4.253,
+   "net_usd": -0.19,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "PBLS",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 0.523,
+   "net_usd": -2.6,
+   "triggered": true
   }
  ],
  "meta": {
   "fail_count": 0,
-  "summary_date": "2026-12-18"
+  "summary_date": "2026-12-21"
  }
 }
