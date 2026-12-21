@@ -1,64 +1,58 @@
 {
  "last_alerted": {
-  "TXG": 1797445712.705612,
-  "ALGM": 1797535108.939248,
-  "CECO": 1797445712.705612,
-  "FRVO": 1797467268.445083,
-  "TDOC": 1797467268.445083,
-  "HOOD": 1797518495.129806,
-  "MXL": 1797535108.939248,
-  "FIGR": 1797535108.939248,
   "ONDS": 1797620912.967213,
   "TTD": 1797620912.967213,
   "CELH": 1797620912.967213,
   "MCHP": 1797633753.828273,
-  "SAIL": 1797633753.828273,
-  "DAN": 1797633753.828273
+  "SAIL": 1797873587.432221,
+  "DAN": 1797633753.828273,
+  "HAWK": 1797873587.432221,
+  "PBLS": 1797873587.432221
  },
  "signals": {
-  "MCHP-1797633753": {
-   "ticker": "MCHP",
-   "created": 1797633753.828273,
-   "session": "afterhours",
-   "kind": "active",
-   "entry": 64.9931,
-   "stop0": 64.5185,
-   "target": 68.9931,
-   "seen_high": 64.9931,
-   "seen_low": 64.9931,
-   "sent": 0,
-   "shares": 1,
-   "value": 64.99,
-   "fees": 3.0
-  },
-  "SAIL-1797633753": {
+  "SAIL-1797873587": {
    "ticker": "SAIL",
-   "created": 1797633753.828273,
-   "session": "afterhours",
+   "created": 1797873587.432221,
+   "session": "regular",
    "kind": "pending",
-   "entry": 27.4274,
-   "stop0": 27.2643,
-   "target": 29.4274,
-   "seen_high": 27.2948,
-   "seen_low": 27.2948,
+   "entry": 28.6987,
+   "stop0": 28.3616,
+   "target": 30.6987,
+   "seen_high": 28.530000686645508,
+   "seen_low": 28.469999313354492,
    "sent": 0,
    "shares": 2,
-   "value": 54.85,
+   "value": 57.4,
    "fees": 3.0
   },
-  "DAN-1797633753": {
-   "ticker": "DAN",
-   "created": 1797633753.828273,
-   "session": "afterhours",
+  "HAWK-1797873587": {
+   "ticker": "HAWK",
+   "created": 1797873587.432221,
+   "session": "regular",
    "kind": "pending",
-   "entry": 21.001,
-   "stop0": 20.8893,
-   "target": 22.3343,
-   "seen_high": 20.95,
-   "seen_low": 20.95,
+   "entry": 22.057,
+   "stop0": 21.6683,
+   "target": 23.3904,
+   "seen_high": 21.850000381469727,
+   "seen_low": 21.81999969482422,
    "sent": 0,
    "shares": 3,
-   "value": 63.0,
+   "value": 66.17,
+   "fees": 3.0
+  },
+  "PBLS-1797873587": {
+   "ticker": "PBLS",
+   "created": 1797873587.432221,
+   "session": "regular",
+   "kind": "pending",
+   "entry": 38.5185,
+   "stop0": 37.8321,
+   "target": 40.5185,
+   "seen_high": 38.61000061035156,
+   "seen_low": 38.380001068115234,
+   "sent": 0,
+   "shares": 2,
+   "value": 77.04,
    "fees": 3.0
   }
  },
@@ -2798,6 +2792,33 @@
    "pnl": null,
    "net_usd": null,
    "triggered": false
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "MCHP",
+   "session": "afterhours",
+   "result": "stop",
+   "pnl": -0.73,
+   "net_usd": -3.47,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "SAIL",
+   "session": "afterhours",
+   "result": "eod",
+   "pnl": 0.338,
+   "net_usd": -2.81,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "DAN",
+   "session": "afterhours",
+   "result": "eod",
+   "pnl": 0.186,
+   "net_usd": -2.88,
+   "triggered": true
   }
  ],
  "meta": {
