@@ -7,52 +7,55 @@
   "PL": 1797896306.630605,
   "ALM": 1797952866.901822,
   "TTD": 1797952866.901822,
-  "COUR": 1797952866.901822
+  "COUR": 1797952866.901822,
+  "VG": 1797972829.940655,
+  "WIX": 1797972829.940655,
+  "PURR": 1797972829.940655
  },
  "signals": {
-  "ALM-1797952866": {
-   "ticker": "ALM",
-   "created": 1797952866.901822,
+  "VG-1797972829": {
+   "ticker": "VG",
+   "created": 1797972829.940655,
    "session": "regular",
    "kind": "active",
-   "entry": 8.8,
-   "stop0": 8.6205,
-   "target": 9.2444,
-   "seen_high": 8.839799880981445,
-   "seen_low": 8.699999809265137,
+   "entry": 11.595,
+   "stop0": 11.527,
+   "target": 12.2617,
+   "seen_high": 11.609999656677246,
+   "seen_low": 11.505000114440918,
+   "sent": 0,
+   "shares": 6,
+   "value": 69.57,
+   "fees": 3.0
+  },
+  "WIX-1797972829": {
+   "ticker": "WIX",
+   "created": 1797972829.940655,
+   "session": "regular",
+   "kind": "active",
+   "entry": 60.505,
+   "stop0": 60.0282,
+   "target": 64.505,
+   "seen_high": 60.505001068115234,
+   "seen_low": 59.88999938964844,
+   "sent": 0,
+   "shares": 1,
+   "value": 60.51,
+   "fees": 3.0
+  },
+  "PURR-1797972829": {
+   "ticker": "PURR",
+   "created": 1797972829.940655,
+   "session": "regular",
+   "kind": "active",
+   "entry": 8.305,
+   "stop0": 8.1971,
+   "target": 8.7494,
+   "seen_high": 8.319999694824219,
+   "seen_low": 8.175000190734863,
    "sent": 0,
    "shares": 9,
-   "value": 79.2,
-   "fees": 3.0
-  },
-  "TTD-1797952866": {
-   "ticker": "TTD",
-   "created": 1797952866.901822,
-   "session": "regular",
-   "kind": "active",
-   "entry": 15.655,
-   "stop0": 15.5385,
-   "target": 16.455,
-   "seen_high": 15.654999732971191,
-   "seen_low": 15.581000328063965,
-   "sent": 0,
-   "shares": 5,
-   "value": 78.27,
-   "fees": 3.0
-  },
-  "COUR-1797952866": {
-   "ticker": "COUR",
-   "created": 1797952866.901822,
-   "session": "regular",
-   "kind": "active",
-   "entry": 4.2531,
-   "stop0": 4.1963,
-   "target": 4.4753,
-   "seen_high": 4.255000114440918,
-   "seen_low": 4.230000019073486,
-   "sent": 0,
-   "shares": 18,
-   "value": 76.56,
+   "value": 74.75,
    "fees": 3.0
   }
  },
@@ -2864,6 +2867,33 @@
    "pnl": null,
    "net_usd": null,
    "triggered": false
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "ALM",
+   "session": "regular",
+   "result": "stop",
+   "pnl": -2.04,
+   "net_usd": -4.62,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "TTD",
+   "session": "regular",
+   "result": "stop",
+   "pnl": -0.744,
+   "net_usd": -3.58,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "COUR",
+   "session": "regular",
+   "result": "stop",
+   "pnl": -1.335,
+   "net_usd": -4.02,
+   "triggered": true
   }
  ],
  "meta": {
