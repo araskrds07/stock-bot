@@ -11,9 +11,58 @@
   "VG": 1797972829.940655,
   "WIX": 1797972829.940655,
   "PURR": 1797972829.940655,
-  "CELH": 1797986975.135451
+  "CELH": 1797986975.135451,
+  "PPTA": 1798058632.650413,
+  "LBRT": 1798058632.650413,
+  "SMCI": 1798058632.650413
  },
- "signals": {},
+ "signals": {
+  "PPTA-1798058632": {
+   "ticker": "PPTA",
+   "created": 1798058632.650413,
+   "session": "regular",
+   "kind": "active",
+   "entry": 16.97,
+   "stop0": 16.8257,
+   "target": 17.97,
+   "seen_high": 17.06999969482422,
+   "seen_low": 16.9242000579834,
+   "sent": 0,
+   "shares": 4,
+   "value": 67.88,
+   "fees": 3.0
+  },
+  "LBRT-1798058632": {
+   "ticker": "LBRT",
+   "created": 1798058632.650413,
+   "session": "regular",
+   "kind": "active",
+   "entry": 13.165,
+   "stop0": 13.0643,
+   "target": 13.8317,
+   "seen_high": 13.164999961853027,
+   "seen_low": 13.055000305175781,
+   "sent": 0,
+   "shares": 6,
+   "value": 78.99,
+   "fees": 3.0
+  },
+  "SMCI-1798058632": {
+   "ticker": "SMCI",
+   "created": 1798058632.650413,
+   "session": "regular",
+   "kind": "pending",
+   "entry": 27.3473,
+   "stop0": 27.1393,
+   "target": 29.3473,
+   "seen_high": 27.334999084472656,
+   "seen_low": 27.19849967956543,
+   "sent": 0,
+   "shares": 2,
+   "value": 54.69,
+   "fees": 3.0
+  }
+ },
  "history": [
   {
    "date": "2026-09-21",
