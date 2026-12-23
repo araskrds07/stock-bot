@@ -10,52 +10,23 @@
   "COUR": 1797952866.901822,
   "VG": 1797972829.940655,
   "WIX": 1797972829.940655,
-  "PURR": 1797972829.940655
+  "PURR": 1797972829.940655,
+  "CELH": 1797986975.135451
  },
  "signals": {
-  "VG-1797972829": {
-   "ticker": "VG",
-   "created": 1797972829.940655,
-   "session": "regular",
-   "kind": "active",
-   "entry": 11.595,
-   "stop0": 11.527,
-   "target": 12.2617,
-   "seen_high": 11.609999656677246,
-   "seen_low": 11.505000114440918,
+  "CELH-1797986975": {
+   "ticker": "CELH",
+   "created": 1797986975.135451,
+   "session": "afterhours",
+   "kind": "pending",
+   "entry": 35.2252,
+   "stop0": 35.0163,
+   "target": 37.2252,
+   "seen_high": 35.14,
+   "seen_low": 35.14,
    "sent": 0,
-   "shares": 6,
-   "value": 69.57,
-   "fees": 3.0
-  },
-  "WIX-1797972829": {
-   "ticker": "WIX",
-   "created": 1797972829.940655,
-   "session": "regular",
-   "kind": "active",
-   "entry": 60.505,
-   "stop0": 60.0282,
-   "target": 64.505,
-   "seen_high": 60.505001068115234,
-   "seen_low": 59.88999938964844,
-   "sent": 0,
-   "shares": 1,
-   "value": 60.51,
-   "fees": 3.0
-  },
-  "PURR-1797972829": {
-   "ticker": "PURR",
-   "created": 1797972829.940655,
-   "session": "regular",
-   "kind": "active",
-   "entry": 8.305,
-   "stop0": 8.1971,
-   "target": 8.7494,
-   "seen_high": 8.319999694824219,
-   "seen_low": 8.175000190734863,
-   "sent": 0,
-   "shares": 9,
-   "value": 74.75,
+   "shares": 2,
+   "value": 70.45,
    "fees": 3.0
   }
  },
@@ -2894,10 +2865,37 @@
    "pnl": -1.335,
    "net_usd": -4.02,
    "triggered": true
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "VG",
+   "session": "regular",
+   "result": "stop",
+   "pnl": -0.586,
+   "net_usd": -3.41,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "WIX",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 0.091,
+   "net_usd": -2.94,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "PURR",
+   "session": "regular",
+   "result": "eod",
+   "pnl": -0.241,
+   "net_usd": -3.18,
+   "triggered": true
   }
  ],
  "meta": {
   "fail_count": 0,
-  "summary_date": "2026-12-21"
+  "summary_date": "2026-12-22"
  }
 }
