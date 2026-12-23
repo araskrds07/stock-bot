@@ -13,23 +13,7 @@
   "PURR": 1797972829.940655,
   "CELH": 1797986975.135451
  },
- "signals": {
-  "CELH-1797986975": {
-   "ticker": "CELH",
-   "created": 1797986975.135451,
-   "session": "afterhours",
-   "kind": "pending",
-   "entry": 35.2252,
-   "stop0": 35.0163,
-   "target": 37.2252,
-   "seen_high": 35.14,
-   "seen_low": 35.14,
-   "sent": 0,
-   "shares": 2,
-   "value": 70.45,
-   "fees": 3.0
-  }
- },
+ "signals": {},
  "history": [
   {
    "date": "2026-09-21",
@@ -2892,6 +2876,15 @@
    "pnl": -0.241,
    "net_usd": -3.18,
    "triggered": true
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "CELH",
+   "session": "afterhours",
+   "result": "expired",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
   }
  ],
  "meta": {
