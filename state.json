@@ -14,52 +14,39 @@
   "CELH": 1797986975.135451,
   "PPTA": 1798058632.650413,
   "LBRT": 1798058632.650413,
-  "SMCI": 1798058632.650413
+  "SMCI": 1798058632.650413,
+  "CLF": 1798073404.615108,
+  "FRVO": 1798073404.615108
  },
  "signals": {
-  "PPTA-1798058632": {
-   "ticker": "PPTA",
-   "created": 1798058632.650413,
-   "session": "regular",
-   "kind": "active",
-   "entry": 16.97,
-   "stop0": 16.8257,
-   "target": 17.97,
-   "seen_high": 17.06999969482422,
-   "seen_low": 16.9242000579834,
+  "CLF-1798073404": {
+   "ticker": "CLF",
+   "created": 1798073404.615108,
+   "session": "afterhours",
+   "kind": "pending",
+   "entry": 13.5135,
+   "stop0": 13.4575,
+   "target": 14.3135,
+   "seen_high": 13.48,
+   "seen_low": 13.48,
+   "sent": 0,
+   "shares": 5,
+   "value": 67.57,
+   "fees": 3.0
+  },
+  "FRVO-1798073404": {
+   "ticker": "FRVO",
+   "created": 1798073404.615108,
+   "session": "afterhours",
+   "kind": "pending",
+   "entry": 17.8378,
+   "stop0": 17.6723,
+   "target": 18.8378,
+   "seen_high": 17.7685,
+   "seen_low": 17.7585,
    "sent": 0,
    "shares": 4,
-   "value": 67.88,
-   "fees": 3.0
-  },
-  "LBRT-1798058632": {
-   "ticker": "LBRT",
-   "created": 1798058632.650413,
-   "session": "regular",
-   "kind": "active",
-   "entry": 13.165,
-   "stop0": 13.0643,
-   "target": 13.8317,
-   "seen_high": 13.164999961853027,
-   "seen_low": 13.055000305175781,
-   "sent": 0,
-   "shares": 6,
-   "value": 78.99,
-   "fees": 3.0
-  },
-  "SMCI-1798058632": {
-   "ticker": "SMCI",
-   "created": 1798058632.650413,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 27.3473,
-   "stop0": 27.1393,
-   "target": 29.3473,
-   "seen_high": 27.334999084472656,
-   "seen_low": 27.19849967956543,
-   "sent": 0,
-   "shares": 2,
-   "value": 54.69,
+   "value": 71.35,
    "fees": 3.0
   }
  },
@@ -2934,10 +2921,37 @@
    "pnl": null,
    "net_usd": null,
    "triggered": false
+  },
+  {
+   "date": "2026-12-23",
+   "ticker": "PPTA",
+   "session": "regular",
+   "result": "eod",
+   "pnl": -0.412,
+   "net_usd": -3.28,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-23",
+   "ticker": "LBRT",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 0.114,
+   "net_usd": -2.91,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-23",
+   "ticker": "SMCI",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 0.193,
+   "net_usd": -2.89,
+   "triggered": true
   }
  ],
  "meta": {
   "fail_count": 0,
-  "summary_date": "2026-12-22"
+  "summary_date": "2026-12-23"
  }
 }
