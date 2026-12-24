@@ -1,8 +1,5 @@
 {
  "last_alerted": {
-  "SAIL": 1797873587.432221,
-  "HAWK": 1797873587.432221,
-  "PBLS": 1797873587.432221,
   "BB": 1797896306.630605,
   "PL": 1797896306.630605,
   "ALM": 1797952866.901822,
@@ -18,52 +15,55 @@
   "CLF": 1798073404.615108,
   "FRVO": 1798073404.615108,
   "BMNR": 1798125033.384398,
-  "ETON": 1798125033.384398
+  "ETON": 1798125033.384398,
+  "SKYD": 1798144596.984118,
+  "RUN": 1798144596.984118,
+  "ONDS": 1798144596.984118
  },
  "signals": {
-  "BMNR-1798125033": {
-   "ticker": "BMNR",
-   "created": 1798125033.384398,
+  "SKYD-1798144596": {
+   "ticker": "SKYD",
+   "created": 1798144596.984118,
    "session": "regular",
-   "kind": "active",
-   "entry": 13.85,
-   "stop0": 13.7032,
-   "target": 14.65,
-   "seen_high": 13.859999656677246,
-   "seen_low": 13.489999771118164,
-   "sent": 0,
-   "shares": 5,
-   "value": 69.25,
-   "fees": 3.0
-  },
-  "PURR-1798125033": {
-   "ticker": "PURR",
-   "created": 1798125033.384398,
-   "session": "regular",
-   "kind": "active",
-   "entry": 8.705,
-   "stop0": 8.6082,
-   "target": 9.1494,
-   "seen_high": 8.704999923706055,
-   "seen_low": 8.600000381469727,
+   "kind": "pending",
+   "entry": 8.7788,
+   "stop0": 8.7423,
+   "target": 9.2232,
+   "seen_high": 8.75,
+   "seen_low": 8.75,
    "sent": 0,
    "shares": 9,
-   "value": 78.34,
+   "value": 79.01,
    "fees": 3.0
   },
-  "ETON-1798125033": {
-   "ticker": "ETON",
-   "created": 1798125033.384398,
+  "RUN-1798144596": {
+   "ticker": "RUN",
+   "created": 1798144596.984118,
    "session": "regular",
-   "kind": "active",
-   "entry": 70.81,
-   "stop0": 69.7276,
-   "target": 74.81,
-   "seen_high": 70.95999908447266,
-   "seen_low": 70.6050033569336,
+   "kind": "pending",
+   "entry": 8.2882,
+   "stop0": 8.2053,
+   "target": 8.7326,
+   "seen_high": 8.2549,
+   "seen_low": 8.2549,
    "sent": 0,
-   "shares": 1,
-   "value": 70.81,
+   "shares": 9,
+   "value": 74.59,
+   "fees": 3.0
+  },
+  "ONDS-1798144596": {
+   "ticker": "ONDS",
+   "created": 1798144596.984118,
+   "session": "regular",
+   "kind": "pending",
+   "entry": 5.1852,
+   "stop0": 5.1249,
+   "target": 5.4518,
+   "seen_high": 5.15,
+   "seen_low": 5.13,
+   "sent": 0,
+   "shares": 15,
+   "value": 77.78,
    "fees": 3.0
   }
  },
@@ -2983,6 +2983,33 @@
    "pnl": null,
    "net_usd": null,
    "triggered": false
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "BMNR",
+   "session": "regular",
+   "result": "stop",
+   "pnl": -1.06,
+   "net_usd": -3.73,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "PURR",
+   "session": "regular",
+   "result": "stop",
+   "pnl": -1.112,
+   "net_usd": -3.87,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "ETON",
+   "session": "regular",
+   "result": "stop",
+   "pnl": -1.529,
+   "net_usd": -4.08,
+   "triggered": true
   }
  ],
  "meta": {
