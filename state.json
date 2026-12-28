@@ -1,61 +1,37 @@
 {
  "last_alerted": {
-  "PURR": 1798125033.384398,
-  "PPTA": 1798058632.650413,
-  "LBRT": 1798058632.650413,
-  "SMCI": 1798058632.650413,
-  "CLF": 1798073404.615108,
-  "FRVO": 1798073404.615108,
-  "BMNR": 1798125033.384398,
-  "ETON": 1798125033.384398,
-  "SKYD": 1798144596.984118,
-  "RUN": 1798144596.984118,
-  "ONDS": 1798144596.984118
+  "YOU": 1798481698.745036,
+  "NAT": 1798481698.745036
  },
  "signals": {
-  "SKYD-1798144596": {
-   "ticker": "SKYD",
-   "created": 1798144596.984118,
+  "YOU-1798481698": {
+   "ticker": "YOU",
+   "created": 1798481698.745036,
    "session": "regular",
    "kind": "pending",
-   "entry": 8.7788,
-   "stop0": 8.7423,
-   "target": 9.2232,
-   "seen_high": 8.75,
-   "seen_low": 8.75,
+   "entry": 56.5715,
+   "stop0": 55.9939,
+   "target": 60.5715,
+   "seen_high": 56.529998779296875,
+   "seen_low": 56.34000015258789,
    "sent": 0,
-   "shares": 9,
-   "value": 79.01,
+   "shares": 1,
+   "value": 56.57,
    "fees": 3.0
   },
-  "RUN-1798144596": {
-   "ticker": "RUN",
-   "created": 1798144596.984118,
+  "NAT-1798481698": {
+   "ticker": "NAT",
+   "created": 1798481698.745036,
    "session": "regular",
    "kind": "pending",
-   "entry": 8.2882,
-   "stop0": 8.2053,
-   "target": 8.7326,
-   "seen_high": 8.2549,
-   "seen_low": 8.2549,
+   "entry": 7.7978,
+   "stop0": 7.7355,
+   "target": 8.1978,
+   "seen_high": 7.789999961853027,
+   "seen_low": 7.78000020980835,
    "sent": 0,
-   "shares": 9,
-   "value": 74.59,
-   "fees": 3.0
-  },
-  "ONDS-1798144596": {
-   "ticker": "ONDS",
-   "created": 1798144596.984118,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 5.1852,
-   "stop0": 5.1249,
-   "target": 5.4518,
-   "seen_high": 5.15,
-   "seen_low": 5.13,
-   "sent": 0,
-   "shares": 15,
-   "value": 77.78,
+   "shares": 10,
+   "value": 77.98,
    "fees": 3.0
   }
  },
@@ -3002,6 +2978,33 @@
    "pnl": -1.529,
    "net_usd": -4.08,
    "triggered": true
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "SKYD",
+   "session": "regular",
+   "result": "cancelled",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "RUN",
+   "session": "regular",
+   "result": "expired",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "ONDS",
+   "session": "regular",
+   "result": "expired",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
   }
  ],
  "meta": {
