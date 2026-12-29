@@ -2,38 +2,23 @@
  "last_alerted": {
   "YOU": 1798481698.745036,
   "NAT": 1798481698.745036,
-  "S": 1798560110.87644,
+  "S": 1798581875.969248,
   "TXG": 1798560110.87644
  },
  "signals": {
-  "S-1798560110": {
+  "S-1798581875": {
    "ticker": "S",
-   "created": 1798560110.87644,
-   "session": "regular",
-   "kind": "active",
-   "entry": 35.96,
-   "stop0": 35.6375,
-   "target": 37.96,
-   "seen_high": 35.97999954223633,
-   "seen_low": 35.90999984741211,
+   "created": 1798581875.969248,
+   "session": "afterhours",
+   "kind": "pending",
+   "entry": 36.8268,
+   "stop0": 36.5652,
+   "target": 38.8268,
+   "seen_high": 36.71,
+   "seen_low": 36.61,
    "sent": 0,
    "shares": 2,
-   "value": 71.92,
-   "fees": 3.0
-  },
-  "TXG-1798560110": {
-   "ticker": "TXG",
-   "created": 1798560110.87644,
-   "session": "regular",
-   "kind": "pending",
-   "entry": 76.036,
-   "stop0": 74.8707,
-   "target": 80.036,
-   "seen_high": 76.0199966430664,
-   "seen_low": 75.61000061035156,
-   "sent": 0,
-   "shares": 1,
-   "value": 76.04,
+   "value": 73.65,
    "fees": 3.0
   }
  },
@@ -3025,10 +3010,28 @@
    "pnl": -0.799,
    "net_usd": -3.62,
    "triggered": true
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "S",
+   "session": "regular",
+   "result": "eod",
+   "pnl": 1.724,
+   "net_usd": -1.76,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "TXG",
+   "session": "regular",
+   "result": "stop",
+   "pnl": -1.533,
+   "net_usd": -4.17,
+   "triggered": true
   }
  ],
  "meta": {
   "fail_count": 0,
-  "summary_date": "2026-12-23"
+  "summary_date": "2026-12-29"
  }
 }
