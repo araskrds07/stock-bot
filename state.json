@@ -5,23 +5,7 @@
   "S": 1798581875.969248,
   "TXG": 1798560110.87644
  },
- "signals": {
-  "S-1798581875": {
-   "ticker": "S",
-   "created": 1798581875.969248,
-   "session": "afterhours",
-   "kind": "pending",
-   "entry": 36.8268,
-   "stop0": 36.5652,
-   "target": 38.8268,
-   "seen_high": 36.71,
-   "seen_low": 36.61,
-   "sent": 0,
-   "shares": 2,
-   "value": 73.65,
-   "fees": 3.0
-  }
- },
+ "signals": {},
  "history": [
   {
    "date": "2026-09-21",
@@ -3028,6 +3012,15 @@
    "pnl": -1.533,
    "net_usd": -4.17,
    "triggered": true
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "S",
+   "session": "afterhours",
+   "result": "expired",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
   }
  ],
  "meta": {

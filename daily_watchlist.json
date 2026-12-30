@@ -1,128 +1,128 @@
 {
- "date": "2026-12-29",
- "built_at": 1798581881.081775,
+ "date": "2026-12-30",
+ "built_at": 1798645042.6451075,
  "tickers": [
-  "UTI",
-  "S",
-  "EXTR",
+  "BB",
+  "TENB",
+  "NTSK",
+  "RDWR",
+  "SAIL",
   "IONQ",
-  "BRBR",
-  "USAR",
-  "MP",
-  "RUN",
-  "LPG",
-  "RXRX",
-  "JMKE",
-  "SKYD",
+  "FSLY",
+  "ATEN",
+  "PLAY",
+  "SNAP",
+  "ULCC",
+  "GTLB",
+  "BAND",
   "U",
-  "RVLV",
-  "DK"
+  "PURR"
  ],
  "meta": {
-  "UTI": {
-   "atr_pct": 5.5,
-   "rvol": 1.63,
-   "change": 6.63,
-   "price": 28.79,
-   "score": 4.23
+  "BB": {
+   "atr_pct": 4.77,
+   "rvol": 5.59,
+   "change": 10.46,
+   "price": 14.31,
+   "score": 5.3
   },
-  "S": {
-   "atr_pct": 4.24,
-   "rvol": 0.73,
-   "change": 5.02,
-   "price": 36.58,
-   "score": 3.57
+  "TENB": {
+   "atr_pct": 4.5,
+   "rvol": 1.9,
+   "change": 6.46,
+   "price": 63.35,
+   "score": 4.2
   },
-  "EXTR": {
-   "atr_pct": 4.4,
-   "rvol": 1.0,
-   "change": 4.09,
-   "price": 34.62,
-   "score": 3.55
+  "NTSK": {
+   "atr_pct": 5.37,
+   "rvol": 1.6,
+   "change": 5.29,
+   "price": 43.69,
+   "score": 4.19
+  },
+  "RDWR": {
+   "atr_pct": 4.5,
+   "rvol": 1.45,
+   "change": 7.79,
+   "price": 53.6,
+   "score": 3.97
+  },
+  "SAIL": {
+   "atr_pct": 4.72,
+   "rvol": 1.16,
+   "change": 5.37,
+   "price": 29.74,
+   "score": 3.87
   },
   "IONQ": {
-   "atr_pct": 8.09,
-   "rvol": 2.11,
-   "change": 8.39,
-   "price": 32.05,
-   "score": 3.46
-  },
-  "BRBR": {
-   "atr_pct": 4.28,
-   "rvol": 0.59,
-   "change": 4.88,
-   "price": 18.04,
-   "score": 3.46
-  },
-  "USAR": {
-   "atr_pct": 10.51,
+   "atr_pct": 8.24,
    "rvol": 3.71,
-   "change": 5.0,
-   "price": 7.24,
-   "score": 3.15
+   "change": 2.75,
+   "price": 32.93,
+   "score": 3.84
   },
-  "MP": {
-   "atr_pct": 7.75,
-   "rvol": 1.53,
-   "change": 1.62,
-   "price": 42.77,
-   "score": 3.01
+  "FSLY": {
+   "atr_pct": 5.51,
+   "rvol": 1.77,
+   "change": 8.17,
+   "price": 21.97,
+   "score": 3.55
   },
-  "RUN": {
-   "atr_pct": 4.86,
-   "rvol": 0.95,
-   "change": 3.49,
-   "price": 8.61,
-   "score": 2.73
+  "ATEN": {
+   "atr_pct": 4.36,
+   "rvol": 0.83,
+   "change": 4.45,
+   "price": 49.4,
+   "score": 3.53
   },
-  "LPG": {
-   "atr_pct": 4.05,
-   "rvol": 1.21,
-   "change": 3.51,
-   "price": 51.26,
-   "score": 2.67
+  "PLAY": {
+   "atr_pct": 8.05,
+   "rvol": 2.22,
+   "change": 4.97,
+   "price": 10.44,
+   "score": 3.51
   },
-  "RXRX": {
-   "atr_pct": 6.4,
-   "rvol": 1.41,
-   "change": 5.94,
-   "price": 3.03,
-   "score": 2.67
+  "SNAP": {
+   "atr_pct": 4.44,
+   "rvol": 1.87,
+   "change": 2.87,
+   "price": 5.74,
+   "score": 3.51
   },
-  "JMKE": {
-   "atr_pct": 4.37,
-   "rvol": 1.6,
-   "change": 3.77,
-   "price": 18.72,
-   "score": 2.65
+  "ULCC": {
+   "atr_pct": 6.11,
+   "rvol": 1.12,
+   "change": 4.75,
+   "price": 8.49,
+   "score": 3.42
   },
-  "SKYD": {
-   "atr_pct": 5.1,
-   "rvol": 0.82,
-   "change": -2.69,
-   "price": 8.68,
-   "score": 2.62
+  "GTLB": {
+   "atr_pct": 4.24,
+   "rvol": 0.65,
+   "change": 3.3,
+   "price": 54.94,
+   "score": 2.89
+  },
+  "BAND": {
+   "atr_pct": 6.47,
+   "rvol": 0.51,
+   "change": 5.53,
+   "price": 44.46,
+   "score": 2.61
   },
   "U": {
-   "atr_pct": 5.63,
-   "rvol": 0.8,
-   "change": -0.43,
-   "price": 53.56,
-   "score": 2.6
+   "atr_pct": 5.51,
+   "rvol": 0.51,
+   "change": 0.46,
+   "price": 53.81,
+   "score": 2.55
   },
-  "RVLV": {
-   "atr_pct": 5.71,
-   "rvol": 0.73,
-   "change": 5.83,
-   "price": 19.78,
-   "score": 2.52
-  },
-  "DK": {
-   "atr_pct": 4.13,
-   "rvol": 0.65,
-   "change": 3.5,
-   "price": 58.31,
-   "score": 2.46
+  "PURR": {
+   "atr_pct": 7.18,
+   "rvol": 1.11,
+   "change": 2.88,
+   "price": 7.68,
+   "score": 2.06
   }
  },
  "post_open_ranked": true,
