@@ -5,37 +5,23 @@
   "S": 1798581875.969248,
   "TXG": 1798560110.87644,
   "HAWK": 1798666719.571779,
-  "BB": 1798666719.571779
+  "BB": 1798666719.571779,
+  "BLSH": 1798732199.033372
  },
  "signals": {
-  "HAWK-1798666719": {
-   "ticker": "HAWK",
-   "created": 1798666719.571779,
-   "session": "afterhours",
+  "BLSH-1798732199": {
+   "ticker": "BLSH",
+   "created": 1798732199.033372,
+   "session": "regular",
    "kind": "pending",
-   "entry": 22.5025,
-   "stop0": 22.2453,
-   "target": 23.8358,
-   "seen_high": 22.36,
-   "seen_low": 22.36,
+   "entry": 24.5145,
+   "stop0": 24.0978,
+   "target": 25.8478,
+   "seen_high": 24.459999084472656,
+   "seen_low": 24.3700008392334,
    "sent": 0,
    "shares": 3,
-   "value": 67.51,
-   "fees": 3.0
-  },
-  "BB-1798666719": {
-   "ticker": "BB",
-   "created": 1798666719.571779,
-   "session": "afterhours",
-   "kind": "pending",
-   "entry": 14.5746,
-   "stop0": 14.3904,
-   "target": 15.3746,
-   "seen_high": 14.53,
-   "seen_low": 14.5,
-   "sent": 0,
-   "shares": 5,
-   "value": 72.87,
+   "value": 73.54,
    "fees": 3.0
   }
  },
@@ -3054,6 +3040,24 @@
    "pnl": null,
    "net_usd": null,
    "triggered": false
+  },
+  {
+   "date": "2026-12-30",
+   "ticker": "HAWK",
+   "session": "afterhours",
+   "result": "eod",
+   "pnl": -0.278,
+   "net_usd": -3.19,
+   "triggered": true
+  },
+  {
+   "date": "2026-12-30",
+   "ticker": "BB",
+   "session": "afterhours",
+   "result": "eod",
+   "pnl": -0.169,
+   "net_usd": -3.12,
+   "triggered": true
   }
  ],
  "meta": {
