@@ -1,27 +1,58 @@
 {
  "last_alerted": {
-  "YOU": 1798481698.745036,
-  "NAT": 1798481698.745036,
   "S": 1798581875.969248,
   "TXG": 1798560110.87644,
   "HAWK": 1798666719.571779,
   "BB": 1798666719.571779,
-  "BLSH": 1798732199.033372
+  "BLSH": 1798732199.033372,
+  "GCT": 1798752889.808942,
+  "CRK": 1798752889.808942,
+  "CELC": 1798752889.808942
  },
  "signals": {
-  "BLSH-1798732199": {
-   "ticker": "BLSH",
-   "created": 1798732199.033372,
-   "session": "regular",
+  "GCT-1798752889": {
+   "ticker": "GCT",
+   "created": 1798752889.808942,
+   "session": "afterhours",
    "kind": "pending",
-   "entry": 24.5145,
-   "stop0": 24.0978,
-   "target": 25.8478,
-   "seen_high": 24.459999084472656,
-   "seen_low": 24.3700008392334,
+   "entry": 64.9893,
+   "stop0": 64.4555,
+   "target": 68.9893,
+   "seen_high": 64.68,
+   "seen_low": 64.68,
    "sent": 0,
-   "shares": 3,
-   "value": 73.54,
+   "shares": 1,
+   "value": 64.99,
+   "fees": 3.0
+  },
+  "CRK-1798752889": {
+   "ticker": "CRK",
+   "created": 1798752889.808942,
+   "session": "afterhours",
+   "kind": "pending",
+   "entry": 10.5382,
+   "stop0": 10.4495,
+   "target": 11.1097,
+   "seen_high": 10.51,
+   "seen_low": 10.5,
+   "sent": 0,
+   "shares": 7,
+   "value": 73.77,
+   "fees": 3.0
+  },
+  "CELC-1798752889": {
+   "ticker": "CELC",
+   "created": 1798752889.808942,
+   "session": "afterhours",
+   "kind": "pending",
+   "entry": 60.3903,
+   "stop0": 59.6816,
+   "target": 64.3903,
+   "seen_high": 60.06,
+   "seen_low": 59.99,
+   "sent": 0,
+   "shares": 1,
+   "value": 60.39,
    "fees": 3.0
   }
  },
@@ -3058,10 +3089,19 @@
    "pnl": -0.169,
    "net_usd": -3.12,
    "triggered": true
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "BLSH",
+   "session": "regular",
+   "result": "cancelled",
+   "pnl": null,
+   "net_usd": null,
+   "triggered": false
   }
  ],
  "meta": {
   "fail_count": 0,
-  "summary_date": "2026-12-30"
+  "summary_date": "2026-12-31"
  }
 }
